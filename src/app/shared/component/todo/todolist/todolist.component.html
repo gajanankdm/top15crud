@@ -1,0 +1,16 @@
+<ul class="list-group">
+    <li class="list-group-item d-flex justify-content-between align-items-center" *ngFor="let li of getdata">
+    <strong>{{li.todoitem}}</strong>    
+
+        <div>
+            <button mat-fab color="primary" class="mr-3"
+            (click)="onedit(li)"
+            >
+          <mat-icon>edit</mat-icon>
+        </button>
+          <button mat-fab color="warn">
+          <mat-icon (click)="onremove(li.todoid)" >delete</mat-icon>
+        </button>
+        </div>
+    </li>
+</ul>

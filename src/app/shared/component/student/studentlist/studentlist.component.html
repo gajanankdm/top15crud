@@ -1,0 +1,36 @@
+<div class="card-body p-0">
+
+    <table class="table table-striped table-hover mb-0 text-center">
+        <thead class="table-dark">
+            <tr>
+                <th>Sr No</th>
+                <th>First Name</th>
+                <th>Last Name</th>
+                <th>Email</th>
+                <th>Contact</th>
+                <th>edit</th>
+                <th>remove</th>
+
+                
+            
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr *ngFor="let student of getdata; let i = index">
+                <td>{{ i + 1 }}</td>
+                <td>{{ student.fname }}</td>
+                <td>{{ student.lname }}</td>
+                <td>{{ student.email }}</td>
+                <td>{{ student.contact }}</td>
+                <td><button (click)="onedit(student)" mat-raised-button color="primary">edit</button></td>
+                <td><button (click)="onremove(student.id)" mat-raised-button color="warn">remove</button></td>
+
+               
+                
+            </tr>
+        </tbody>
+
+    </table>
+
+</div>

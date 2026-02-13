@@ -1,0 +1,27 @@
+<!-- TABLE -->
+<div class="card shadow">
+    <div class="card-body">
+
+        <table class="table table-bordered table-hover text-center">
+            <thead class="table-dark">
+                <tr>
+                    <th>sr</th>
+                    <th>Username</th>
+                    <th>User Role</th>
+                    <th>Edit</th>
+                    <th>Remove</th>
+
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr *ngFor="let user of getdata; let i = index">
+                    <td>{{ i + 1 }}</td>
+                    <td>{{ user.username }}</td>
+                    <td>{{ user.userrole }}</td>
+
+                    <td><button (click)="onedit(user)" mat-raised-button color="primary">Edit</button></td>
+                    <td><button (click)="onRemove(user.id)" mat-raised-button color="warn">Remove</button></td>
+                </tr>
+            </tbody>
+        </table>

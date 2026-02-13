@@ -1,0 +1,34 @@
+<div class="card shadow p-4">
+
+  <form [formGroup]="studentForm" (ngSubmit)="onstdadd()">
+
+    <div class="form-group mb-3">
+      <label>First Name</label>
+      <input type="text" class="form-control" formControlName="fname">
+    </div>
+
+    <div class="form-group mb-3">
+      <label>Last Name</label>
+      <input type="text" class="form-control" formControlName="lname">
+    </div>
+
+    <div class="form-group mb-3">
+      <label>Email</label>
+      <input type="email" class="form-control" formControlName="email">
+    </div>
+
+    <div class="form-group mb-3">
+      <label>Contact</label>
+      <input type="text" class="form-control" formControlName="contact">
+    </div>
+
+    <button *ngIf="!iseditmode" class="btn btn-primary w-100" type="submit">
+      Submit
+    </button>
+     <button (click)="onupdate()" *ngIf="iseditmode" class="btn btn-primary w-100" type="button">
+      update
+    </button>
+
+  </form>
+
+</div>
